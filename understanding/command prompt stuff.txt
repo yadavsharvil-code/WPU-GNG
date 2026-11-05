@@ -31,7 +31,12 @@ Shows modified, staged, and untracked files.
 git init
 Initializes a new Git repository in the current directory.
 Creates the .git folder to track project changes.
-
+rd Test 
+— Deletes the empty folder named Test.
+rd /s Test 
+— Deletes the folder Test along with all its files and subfolders.
+rd /s /q Test 
+— Deletes the folder and its contents without asking for confirmation.
  
 
 why was this command used?
